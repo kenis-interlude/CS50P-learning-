@@ -1,2 +1,2 @@
 # CS50P-learning-
-- Ok, so this is my first repo ever
+- umm... no comment for the README. I will update when I have more important info to share.
